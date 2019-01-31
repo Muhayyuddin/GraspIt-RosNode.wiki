@@ -1,1 +1,1 @@
-to understand how to use the graspit_ros node a client is also provided 
+to understand how to use the graspit_ros node a client is also provided.... DOCUMENTATION IN PROCESS 
